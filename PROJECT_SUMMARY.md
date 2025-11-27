@@ -129,16 +129,16 @@ open http://localhost:3000/api/docs
 
 ## 🎯 Interview Tasks
 
-### Task 1: Pet Management APIs (25 min) ⭐ Priority
+### Task 1: Pet Management APIs ⭐ Priority
 - Implement filtering and pagination
 - Add relation loading
 - Implement adoption logic
 
-### Task 2: Adoption Applications (20 min) ⭐ Priority
+### Task 2: Adoption Applications ⭐ Priority
 - Implement application submission
 - Implement review with auto-adopt
 
-### Task 3: Statistics Endpoint (15 min) ⭐ Optional
+### Task 3: Statistics Endpoint ⭐ Optional
 - Add shelter statistics endpoint
 - Optimize queries
 
@@ -231,7 +231,7 @@ The project successfully provides:
 - ✅ Complete reference module
 - ✅ 2-3 incomplete modules with TODOs
 - ✅ Tests NestJS fundamentals
-- ✅ Completable in 1 hour
+- ✅ Can be completed in a reasonable timeframe
 - ✅ Engaging and realistic
 
 ## 📝 Notes

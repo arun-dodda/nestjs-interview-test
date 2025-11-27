@@ -33,6 +33,7 @@ You're building features for a Pet Rescue Center Management System. The project 
 ### What's Already Built (Reference Implementation)
 
 ✅ **SheltersModule** - Complete working example with:
+
 - CRUD operations
 - Pagination
 - Validation
@@ -41,12 +42,14 @@ You're building features for a Pet Rescue Center Management System. The project 
 - Swagger documentation
 
 ✅ **Common Utilities** - Reusable helpers for:
+
 - Pagination
 - Response formatting
 - Exception handling
 - Validation
 
 ✅ **Database Setup** - TypeORM with:
+
 - Entity definitions
 - Relationships
 - Migrations
@@ -54,17 +57,16 @@ You're building features for a Pet Rescue Center Management System. The project 
 
 ## 🎯 Interview Instructions
 
-**Time Limit**: 1 hour
-
 **Goal**: Complete as many tasks as possible. Don't worry if you don't finish everything!
 
 ### Your Tasks
 
-#### **Task 1: Pet Management APIs (25 minutes)** ⭐ PRIORITY
+#### **Task 1: Pet Management APIs** ⭐ PRIORITY
 
 Complete the TODO items in the `PetsModule`:
 
 **Files to edit:**
+
 - `src/pets/pets.service.ts`
 - `src/pets/pets.controller.ts`
 
@@ -86,6 +88,7 @@ Complete the TODO items in the `PetsModule`:
    - Return appropriate errors
 
 **Success Criteria:**
+
 - All three endpoints work correctly
 - Proper error handling (404, 400)
 - Pagination works
@@ -93,11 +96,12 @@ Complete the TODO items in the `PetsModule`:
 
 ---
 
-#### **Task 2: Adoption Application APIs (20 minutes)** ⭐ PRIORITY
+#### **Task 2: Adoption Application APIs** ⭐ PRIORITY
 
 Complete the TODO items in the `AdoptionApplicationsModule`:
 
 **Files to edit:**
+
 - `src/adoption-applications/adoption-applications.service.ts`
 - `src/adoption-applications/adoption-applications.controller.ts`
 
@@ -116,6 +120,7 @@ Complete the TODO items in the `AdoptionApplicationsModule`:
    - Return appropriate errors
 
 **Success Criteria:**
+
 - Can submit applications for available pets
 - Cannot submit for adopted/pending pets
 - Review updates application correctly
@@ -123,11 +128,12 @@ Complete the TODO items in the `AdoptionApplicationsModule`:
 
 ---
 
-#### **Task 3: Statistics Endpoint (15 minutes)** ⭐ NICE TO HAVE
+#### **Task 3: Statistics Endpoint** ⭐ NICE TO HAVE
 
 Add a statistics endpoint to the `SheltersController`:
 
 **File to edit:**
+
 - `src/shelters/shelters.controller.ts`
 - `src/shelters/shelters.service.ts`
 
@@ -152,11 +158,13 @@ Add a statistics endpoint to the `SheltersController`:
 ```
 
 **Requirements:**
+
 - Calculate all statistics from the database
 - Use TypeORM QueryBuilder for efficiency (avoid N+1 queries)
 - Calculate `capacity_remaining` as `shelter.capacity - total_pets`
 
 **Success Criteria:**
+
 - Endpoint returns correct statistics
 - Efficient database queries
 - Proper error handling
@@ -221,6 +229,7 @@ You will be evaluated on:
 ### Reference the Working Code
 
 The `SheltersModule` is a complete, working example. Use it as a reference for:
+
 - Service patterns
 - Controller structure
 - Error handling
@@ -230,6 +239,7 @@ The `SheltersModule` is a complete, working example. Use it as a reference for:
 ### Common Utilities Available
 
 Located in `src/common/`:
+
 - `PaginationDto` - For pagination query params
 - `createPaginatedResponse()` - Helper for paginated responses
 - `getSkipValue()` - Calculate skip for pagination
@@ -321,6 +331,7 @@ src/
 ## 🗄️ Database Schema
 
 ### Shelters
+
 - `id` (UUID)
 - `name` (string, unique)
 - `location` (string)
@@ -331,6 +342,7 @@ src/
 - `pets` → One-to-Many with Pet
 
 ### Pets
+
 - `id` (UUID)
 - `name` (string)
 - `species` (enum: DOG, CAT, RABBIT, BIRD, OTHER)
@@ -345,6 +357,7 @@ src/
 - `shelter` → Many-to-One with Shelter
 
 ### Adoption Applications
+
 - `id` (UUID)
 - `pet_id` (UUID, foreign key)
 - `applicant_name` (string)
@@ -361,6 +374,7 @@ src/
 ## ❓ Questions?
 
 If anything is unclear:
+
 1. Check the `SheltersModule` for reference implementations
 2. Look at the TODO comments in the code - they contain detailed hints
 3. Use the Swagger docs to understand the expected API behavior
@@ -369,10 +383,10 @@ If anything is unclear:
 ## 🎉 Good Luck!
 
 Remember:
+
 - **Quality over quantity** - Working code is better than half-finished features
 - **Use the reference code** - The SheltersModule shows you the patterns
 - **Test as you go** - Use Swagger to verify each endpoint
 - **Ask questions** - If stuck, ask for help!
 
 The seed data includes 3 shelters and 10 pets to test with. Happy coding! 🐶🐱🐰🐦
-

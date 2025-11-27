@@ -29,9 +29,9 @@ open http://localhost:3000/api/docs
 
 **Read the full instructions in `README.md`**
 
-1. **Task 1** (25 min): Complete Pet Management APIs in `src/pets/`
-2. **Task 2** (20 min): Complete Adoption Applications in `src/adoption-applications/`
-3. **Task 3** (15 min): Add Statistics endpoint to `src/shelters/`
+1. **Task 1**: Complete Pet Management APIs in `src/pets/`
+2. **Task 2**: Complete Adoption Applications in `src/adoption-applications/`
+3. **Task 3**: Add Statistics endpoint to `src/shelters/`
 
 ### Testing Your Work
 
@@ -61,7 +61,7 @@ npm run dev
 
 ### Evaluation
 
-1. **Let candidate work independently for 1 hour**
+1. **Let candidate work independently**
 2. **Test their implementation**: Visit http://localhost:3000/api/docs
 3. **Review code quality**: Check against `SOLUTION.md`
 4. **Score using**: Evaluation checklist in `SOLUTION.md`
@@ -71,12 +71,6 @@ npm run dev
 - `INTERVIEW_NOTES.md` - Detailed evaluation guide
 - `SOLUTION.md` - Complete implementations
 - `CONTRIBUTING.md` - Coding standards
-
-### Time Warnings
-
-- ⏰ 30 minutes: "Halfway through!"
-- ⏰ 45 minutes: "15 minutes remaining"
-- ⏰ 55 minutes: "5 minutes left"
 
 ---
 

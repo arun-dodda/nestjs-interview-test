@@ -1,0 +1,50 @@
+version: '3.8'
+
+services:
+  postgres:
+    image: postgres:15-alpine
+    container_name: pet-rescue-db
+    restart: unless-stopped
+    ports:
+      - '5432:5432'
+    environment:
+      POSTGRES_USER: petrescue
+      POSTGRES_PASSWORD: petrescue123
+      POSTGRES_DB: pet_rescue_db
+    volumes:
+      - postgres_data:/var/lib/postgresql/data
+    healthcheck:
+      test: ['CMD-SHELL', 'pg_isready -U petrescue -d pet_rescue_db']
+      interval: 10s
+      timeout: 5s
+      retries: 5
+    networks:
+      - pet-rescue-network
+
+  pgadmin:
+    image: dpage/pgadmin4:latest
+    container_name: pet-rescue-pgadmin
+    restart: unless-stopped
+    ports:
+      - '5050:80'
+    environment:
+      PGADMIN_DEFAULT_EMAIL: admin@petrescue.local
+      PGADMIN_DEFAULT_PASSWORD: admin123
+      PGADMIN_CONFIG_SERVER_MODE: 'False'
+    volumes:
+      - pgadmin_data:/var/lib/pgadmin
+    depends_on:
+      - postgres
+    networks:
+      - pet-rescue-network
+
+volumes:
+  postgres_data:
+    driver: local
+  pgadmin_data:
+    driver: local
+
+networks:
+  pet-rescue-network:
+    driver: bridge
+

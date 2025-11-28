@@ -210,20 +210,6 @@ curl -X PATCH http://localhost:3000/api/adoption-applications/{app-id}/review \
   }'
 ```
 
-## 📊 Evaluation Criteria
-
-You will be evaluated on:
-
-- ✅ **Code Organization** - Clean, readable, and well-structured code
-- ✅ **NestJS Patterns** - Proper use of decorators, DI, modules
-- ✅ **Input Validation** - Correct use of DTOs and class-validator
-- ✅ **Error Handling** - Appropriate exceptions with helpful messages
-- ✅ **TypeORM Usage** - Efficient queries, relations, transactions
-- ✅ **Business Logic** - Correct implementation of requirements
-- ✅ **Type Safety** - No `any` types, proper TypeScript usage
-- ✅ **API Documentation** - Swagger decorators and descriptions
-- ✅ **Bonus: Tests** - Unit tests for your implementations
-
 ## 💡 Tips & Hints
 
 ### Reference the Working Code
@@ -381,12 +367,3 @@ If anything is unclear:
 4. Ask the interviewer for clarification
 
 ## 🎉 Good Luck!
-
-Remember:
-
-- **Quality over quantity** - Working code is better than half-finished features
-- **Use the reference code** - The SheltersModule shows you the patterns
-- **Test as you go** - Use Swagger to verify each endpoint
-- **Ask questions** - If stuck, ask for help!
-
-The seed data includes 3 shelters and 10 pets to test with. Happy coding! 🐶🐱🐰🐦

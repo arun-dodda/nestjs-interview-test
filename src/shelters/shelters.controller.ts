@@ -9,13 +9,7 @@ import {
   Query,
   ParseUUIDPipe,
 } from '@nestjs/common';
-import {
-  ApiTags,
-  ApiOperation,
-  ApiResponse,
-  ApiParam,
-  ApiQuery,
-} from '@nestjs/swagger';
+import { ApiTags, ApiOperation, ApiResponse, ApiParam, ApiQuery } from '@nestjs/swagger';
 import { SheltersService } from './shelters.service';
 import { CreateShelterDto } from './dto/create-shelter.dto';
 import { UpdateShelterDto } from './dto/update-shelter.dto';
@@ -59,10 +53,7 @@ export class SheltersController {
   @ApiResponse({ status: 200, description: 'Shelter successfully updated' })
   @ApiResponse({ status: 404, description: 'Shelter not found' })
   @ApiResponse({ status: 409, description: 'Conflict - shelter name already exists' })
-  update(
-    @Param('id', ParseUUIDPipe) id: string,
-    @Body() updateShelterDto: UpdateShelterDto,
-  ) {
+  update(@Param('id', ParseUUIDPipe) id: string, @Body() updateShelterDto: UpdateShelterDto) {
     return this.sheltersService.update(id, updateShelterDto);
   }
 
@@ -94,4 +85,3 @@ export class SheltersController {
   //   // }
   // }
 }
-

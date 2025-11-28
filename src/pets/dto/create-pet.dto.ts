@@ -41,4 +41,3 @@ export class CreatePetDto {
   @IsUUID()
   shelter_id: string;
 }
-

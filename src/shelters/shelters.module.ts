@@ -11,4 +11,3 @@ import { Shelter } from '../entities/shelter.entity';
   exports: [SheltersService],
 })
 export class SheltersModule {}
-

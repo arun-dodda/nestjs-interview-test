@@ -25,4 +25,3 @@ import { AdoptionApplication } from '../entities/adoption-application.entity';
   ],
 })
 export class DatabaseModule {}
-

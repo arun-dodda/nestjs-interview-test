@@ -14,7 +14,9 @@ async function seed() {
     const applicationRepo = AppDataSource.getRepository(AdoptionApplication);
 
     // Clear existing data using raw SQL with CASCADE to handle foreign keys
-    await AppDataSource.query('TRUNCATE TABLE "adoption_applications", "pets", "shelters" RESTART IDENTITY CASCADE');
+    await AppDataSource.query(
+      'TRUNCATE TABLE "adoption_applications", "pets", "shelters" RESTART IDENTITY CASCADE',
+    );
     console.log('🧹 Cleared existing data');
 
     // Create shelters
@@ -178,4 +180,3 @@ async function seed() {
 }
 
 seed();
-

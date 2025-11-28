@@ -89,4 +89,3 @@ export class Pet {
   @OneToMany(() => AdoptionApplication, (application) => application.pet)
   applications: AdoptionApplication[];
 }
-

@@ -7,9 +7,7 @@ import { ReviewAdoptionApplicationDto } from './dto/review-adoption-application.
 @ApiTags('Adoption Applications')
 @Controller('adoption-applications')
 export class AdoptionApplicationsController {
-  constructor(
-    private readonly adoptionApplicationsService: AdoptionApplicationsService,
-  ) {}
+  constructor(private readonly adoptionApplicationsService: AdoptionApplicationsService) {}
 
   // TODO: Task 2 - Implement POST /adoption-applications
   // Requirements:
@@ -75,12 +73,8 @@ export class AdoptionApplicationsController {
   @ApiResponse({ status: 200, description: 'Application successfully reviewed' })
   @ApiResponse({ status: 400, description: 'Application has already been reviewed' })
   @ApiResponse({ status: 404, description: 'Application not found' })
-  review(
-    @Param('id', ParseUUIDPipe) id: string,
-    @Body() reviewDto: ReviewAdoptionApplicationDto,
-  ) {
+  review(@Param('id', ParseUUIDPipe) id: string, @Body() reviewDto: ReviewAdoptionApplicationDto) {
     // TODO: Call adoptionApplicationsService.review with id and reviewDto
     return this.adoptionApplicationsService.review(id, reviewDto);
   }
 }
-

@@ -64,4 +64,3 @@ export const mockPaginatedResponse = (data: any[], total = 10) => ({
     totalPages: Math.ceil(total / 10),
   },
 });
-

@@ -59,9 +59,7 @@ describe('Pet Rescue API (e2e)', () => {
     });
 
     it('/api/shelters/:id (GET) - should return 400 for invalid UUID', () => {
-      return request(app.getHttpServer())
-        .get('/api/shelters/invalid-uuid')
-        .expect(400);
+      return request(app.getHttpServer()).get('/api/shelters/invalid-uuid').expect(400);
     });
 
     it('/api/shelters (POST) - should validate required fields', () => {
@@ -88,19 +86,13 @@ describe('Pet Rescue API (e2e)', () => {
     });
 
     it('/api/pets?species=DOG (GET) - should filter by species', () => {
-      return request(app.getHttpServer())
-        .get('/api/pets?species=DOG')
-        .expect(200);
+      return request(app.getHttpServer()).get('/api/pets?species=DOG').expect(200);
     });
   });
 
   describe('Adoption Applications API', () => {
     it('/api/adoption-applications (POST) - should validate required fields', () => {
-      return request(app.getHttpServer())
-        .post('/api/adoption-applications')
-        .send({})
-        .expect(400);
+      return request(app.getHttpServer()).post('/api/adoption-applications').send({}).expect(400);
     });
   });
 });
-

@@ -94,4 +94,3 @@ export class SheltersService {
     await this.shelterRepository.remove(shelter);
   }
 }
-

@@ -110,4 +110,3 @@ export class InitialSchema1700000000000 implements MigrationInterface {
     await queryRunner.query(`DROP TABLE "shelters"`);
   }
 }
-

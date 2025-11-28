@@ -23,4 +23,3 @@ import { AdoptionApplicationsModule } from './adoption-applications/adoption-app
   ],
 })
 export class AppModule {}
-

@@ -28,4 +28,3 @@ export function createPaginatedResponse<T>(
 export function getSkipValue(page: number, limit: number): number {
   return (page - 1) * limit;
 }
-

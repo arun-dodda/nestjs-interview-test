@@ -6,4 +6,3 @@ import { CreateShelterDto } from './create-shelter.dto';
  * All fields from CreateShelterDto are optional using PartialType
  */
 export class UpdateShelterDto extends PartialType(CreateShelterDto) {}
-

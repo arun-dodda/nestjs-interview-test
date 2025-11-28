@@ -66,4 +66,3 @@ export class AdoptionApplication {
   @JoinColumn({ name: 'pet_id' })
   pet: Pet;
 }
-

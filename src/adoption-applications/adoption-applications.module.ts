@@ -11,4 +11,3 @@ import { Pet } from '../entities/pet.entity';
   providers: [AdoptionApplicationsService],
 })
 export class AdoptionApplicationsModule {}
-

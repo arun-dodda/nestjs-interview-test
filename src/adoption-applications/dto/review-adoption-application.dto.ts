@@ -19,4 +19,3 @@ export class ReviewAdoptionApplicationDto {
   @IsString()
   notes?: string;
 }
-

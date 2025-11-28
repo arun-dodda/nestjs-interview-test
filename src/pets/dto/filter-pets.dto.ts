@@ -30,4 +30,3 @@ export class FilterPetsDto extends PaginationDto {
   @IsUUID()
   shelter_id?: string;
 }
-

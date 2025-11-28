@@ -28,17 +28,7 @@ export class PetsService {
   // - Example: const where: any = {};
   //            if (filterPetsDto.species) where.species = filterPetsDto.species;
   async findAll(filterPetsDto: FilterPetsDto): Promise<PaginatedResponse<Pet>> {
-    // TODO: Implement filtering logic
-    // const { page = 1, limit = 10, species, adoption_status, shelter_id } = filterPetsDto;
-    // const skip = getSkipValue(page, limit);
-    //
-    // Build where clause...
-    // const where: any = {};
-    // if (species) where.species = species;
-    // ... add other filters
-    //
-    // const [pets, total] = await this.petRepository.findAndCount({ where, skip, take: limit, ... });
-    // return createPaginatedResponse(pets, total, page, limit);
+    // TODO: Implement filtering and pagination logic here
 
     throw new Error('Method not implemented - TODO for candidate');
   }
@@ -51,14 +41,9 @@ export class PetsService {
   //
   // Hints:
   // - Use this.petRepository.findOne({ where: { id }, relations: ['shelter'] })
-  // - Check if result is null and throw NotFoundException
+  // - Check if result is null and throw NotFoundException with message: `Pet with ID "${id}" not found`
   async findOne(id: string): Promise<Pet> {
-    // TODO: Implement find by ID with shelter relation
-    // const pet = await this.petRepository.findOne({ where: { id }, relations: ['shelter'] });
-    // if (!pet) {
-    //   throw new NotFoundException(`Pet with ID "${id}" not found`);
-    // }
-    // return pet;
+    // TODO: Implement find by ID with shelter relation here
 
     throw new Error('Method not implemented - TODO for candidate');
   }
@@ -74,30 +59,15 @@ export class PetsService {
   // Business Logic:
   // 1. Find pet (will throw NotFoundException if not found)
   // 2. Validate pet is AVAILABLE
-  // 3. Update fields
+  // 3. Update fields (adoption_status and adoption_date)
   // 4. Save to database
   //
   // Error Messages:
   // - If PENDING: "This pet has a pending adoption application"
   // - If ADOPTED: "This pet has already been adopted"
   async adoptPet(id: string): Promise<Pet> {
-    // TODO: Implement adoption logic
-    // const pet = await this.findOne(id);
-    //
-    // if (pet.adoption_status === AdoptionStatus.ADOPTED) {
-    //   throw new BadRequestException('This pet has already been adopted');
-    // }
-    //
-    // if (pet.adoption_status === AdoptionStatus.PENDING) {
-    //   throw new BadRequestException('This pet has a pending adoption application');
-    // }
-    //
-    // pet.adoption_status = AdoptionStatus.ADOPTED;
-    // pet.adoption_date = new Date();
-    //
-    // return await this.petRepository.save(pet);
+    // TODO: Implement adoption logic here
 
     throw new Error('Method not implemented - TODO for candidate');
   }
 }
-

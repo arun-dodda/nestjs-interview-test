@@ -11,4 +11,3 @@ import { Pet } from '../entities/pet.entity';
   exports: [PetsService],
 })
 export class PetsModule {}
-

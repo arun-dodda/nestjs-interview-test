@@ -40,4 +40,3 @@ export class Shelter {
   @OneToMany(() => Pet, (pet) => pet.shelter)
   pets: Pet[];
 }
-

@@ -42,4 +42,3 @@ export class CreateAdoptionApplicationDto {
   @IsString()
   notes?: string;
 }
-

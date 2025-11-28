@@ -49,4 +49,3 @@ export class CreateShelterDto {
   @IsBoolean()
   is_active?: boolean;
 }
-
